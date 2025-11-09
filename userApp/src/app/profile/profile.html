@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>User Profile</h2>
+
+  <div *ngIf="user; else noUser" class="profile-card">
+    <p><strong>Name:</strong> {{ user.name }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+  </div>
+
+  <ng-template #noUser>
+    <p>No user is logged in.</p>
+  </ng-template>
+
+  <a routerLink="/login" class="btn secondary">Logout</a>
+</div>
